@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Hotline</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+    <!-- navbar -->
+    <div class="navba flex flex-col lg:flex-row justify-between m-4 gap-4">
+        <div class="flex gap-[10px]">
+            <img class="h-[50px] mt-2" src="assets/logo.png" alt="">
+            <h1 class="font-bold text-2xl text-green-800">Emergency <br> Service </h1>
+        </div>
+        <div class="flex gap-[30px]">
+
+            <div class="flex gap-3  w-[100px] h-[45px] m-auto justify-center items-center rounded-3xl  bg-green-100 ">
+                <h1 id="heart_main"  class="font-bold">0</h1>
+                <img class="h-[25px]" src="assets/heart.png" alt="">
+            </div>
+
+            <div class="flex gap-3  w-[100px] h-[45px] m-auto justify-center items-center rounded-3xl bg-green-100 ">
+                <p id="coin_main" class="font-bold">100</p>
+                <img class="h-[25px]  " src="assets/coin.png" alt="">
+            </div>
+
+            <div class=" flex  gap-3  w-[100px] h-[45px] m-auto justify-center rounded-2xl " >
+                <h1 class="font-bold text-white bg-green-600 w-full rounded-3xl pl-6 pt-2 "> 0 copy</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- banner -->
+     <div class="mt-10  
+     bg-gradient-to-l from-[#013223] to-[#006445] flex flex-col items-center justify-center h-[200px]
+     ">
+        <img class="h-[80px] " src="assets/logo.png" alt="">
+        <h1 class="font-bold text-white text-3xl pt-3">Emergency Service Directory</h1>
+        <p class="text-white font-semibold pt-3">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+     </div>
+
+    <!-- card -->
+    <div class="flex flex-col lg:flex-row bg-[#dfefff]">
+           <!-- 1 -->
+        <div class="w-full max-w-screen-xl mx-auto mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div class="w-full max-w-md border-2 border-gray-200 bg-white rounded-xl m-2 p-4 shadow-xl shadow-gray-300 flex flex-col justify-between">
+                <div class="flex justify-between items-center ">
+                    <img class=" rounded-2xl bg-[#FFE3E2]" src="assets/emergency.png" alt="">
+                    <i id="heart1" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">National Emergency Number</h1>
+                    <p class="text-gray-500">National Emergency</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">999</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[50px] bg-gray-200 pl-3">All</p>
+                </div>
+                <div class=" justify-between mt-5">
+                      <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black "> <i class="fa-regular fa-copy  text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn1" class=" btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+                <!-- 2 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class=" h-[60px] rounded-2xl bg-[#DFEFFF]" src="assets/police.png" alt="">
+                    <i id="heart2" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Police Helpline  Number</h1>
+                    <p class="text-gray-500">Police</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">999</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[70px] bg-gray-200 pl-3">Police</p>
+                </div>
+                <div class="flex justify-between mt-5">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black "> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn2" class="btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+            <!-- 3 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class="h-[60px] rounded-2xl bg-[#FFE3E2]" src="assets/fire-service.png" alt="">
+                    <i id="heart3"  class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Fire Service Number</h1>
+                    <p class="text-gray-500">Fire Service</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">999</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[50px] bg-gray-200 pl-3">Fire</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black"> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn3" class=" btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+
+                </div>
+            </div>
+              <!-- 4 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class="h-[60px] rounded-2xl bg-[#FFE3E2]" src="assets/ambulance.png" alt="">
+                    <i id="heart4" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Ambulance Service</h1>
+                    <p class="text-gray-500">Ambulance </p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">1994-999999</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[70px] bg-gray-200 pl-3">Health</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black "> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn4" class=" btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+            <!-- 5 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class=" rounded-2xl bg-[#FFE3E2]" src="assets/emergency.png" alt="">
+                    <i id="heart5" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Women & Child Helpline</h1>
+                    <p class="text-gray-500">Women & Child Helpline</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">109</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[60px] bg-gray-200 pl-3">Help</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black"> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn5" class="btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+            <!-- 6 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class=" rounded-2xl bg-[#FFE3E2]" src="assets/emergency.png" alt="">
+                    <i id="heart6" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Anti-Corruption helpline</h1>
+                    <p class="text-gray-500">Anti-Corruption</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">106</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[60px] bg-gray-200 pl-3">Govt</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black"> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn6" class=" btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+            <!-- 7 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class=" rounded-2xl bg-[#FFE3E2]" src="assets/emergency.png" alt="">
+                    <i id="heart7" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Electricity Helpline</h1>
+                    <p class="text-gray-500">Electricity Outage</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">16216</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[100px] bg-gray-200 pl-3">Electricity</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black"> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn7" class="btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+             <!-- 8 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class="h-[60px] rounded-2xl bg-[#FFE3E2]" src="assets/brac.png" alt="">
+                    <i id="heart8" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Brac Helpline</h1>
+                    <p class="text-gray-500">Brac</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">16445</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[60px] bg-gray-200 pl-3">NGO</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black"> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn8" class="btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+                </div>
+            </div>
+            <!-- 9 -->
+            <div class="w-[380px] border-2 border-gray-200 h-[350px] bg-white rounded-xl m-5 p-5 shadow-xl shadow-gray-300">
+                <div class="flex justify-between items-center ">
+                    <img class="h-[60px] rounded-2xl bg-[#FFE3E2]" src="assets/Bangladesh-Railway.png" alt="">
+                    <i id="heart9" class="fa-regular fa-heart "></i>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">Bangladesh Railway Helpline</h1>
+                    <p class="text-gray-500">Bangladesh Railway</p>
+                </div>
+                <div class="mt-5">
+                    <h1 class="font-bold text-xl">163</h1>
+                    <p class="text-gray-500 border-2 border-gray-200 rounded-xl w-[80px] bg-gray-200 pl-3">Travel</p>
+                </div>
+                <div class="flex justify-between mt-5 h-9">
+                    <button class="text-gray-500 btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 hover:bg-black"> <i class="fa-regular fa-copy text-gray-500"></i>Copy</button>
+
+                      <button id="call_btn9" class="btn btn-soft btn-primary border-2 border-gray-200 w-[45%] rounded-lg h-9 bg-green-600 hover:bg-gray-300"> <i class="fa-solid fa-phone-volume"></i> Call</button>
+
+                </div>
+            </div>
+            
+        </div>
+
+    <!--  TRANSACTION -->
+    <div class="w-full max-w-md ml-0 lg:ml-5 mt-5 rounded-xl m-2 bg-white flex-shrink-0">
+            <div class="flex justify-between">
+                <div class="flex justify-center   gap-[15px] font-bold text-lg m-2">
+                    <i class="fa-regular fa-clock mt-2"></i>
+                    <p>Call History</p>
+                </div>
+                <div>
+                    <button id="clear_btn" class=" rounded-xl m-2 ml-5 w-[100px] h-[40px] items-center bg-green-600 text-white font-bold hover:bg-gray-300  ">Clear</button>
+                </div>
+            </div>
+
+            <div id="transaction_container">
+
+            </div>      
+        
+        </div>   
+
+    </div>
+
+<script> 
+const transactionData = [];
+
+function handleHeartClick() {
+    console.log("Heart Clicked");
+
+    const heartElement = document.getElementById("heart_main");
+    let heartValue = parseInt(heartElement.innerText);
+    console.log("Current Heart Value:", heartValue);
+    
+    heartValue += 1;
+    console.log("Updated Heart Value:", heartValue);
+
+    heartElement.innerText = heartValue;
+}
+
+for (let i = 1; i <= 9; i++) {
+    const heart = document.getElementById("heart" + i);
+    if (heart) {
+        heart.addEventListener("click", handleHeartClick);
+    }
+}
+
+// call btn
+document.getElementById("call_btn1").addEventListener("click", function () {
+    const coins = parseInt(document.getElementById("coin_main").innerText);
+
+    if (coins < 20) {
+        alert("You don't have enough coins. Minimum 20 coins required to call.");
+        return; 
+    }
+
+    // coin cut
+    const availableCoins = coins - 20;
+    document.getElementById("coin_main").innerText = availableCoins;
+
+    // alert
+    alert("Calling National Emergency Service 999...?");
+        const data = {
+            title : "National Emergency Number",
+            number : "999",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION 
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+                
+            }
+
+        // TRANSACTION 
+
+    })
+    document.getElementById("call_btn2").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert("You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Police Helpline Service 999...?");
+        
+        const data = {
+            title : "Police Helpline Number",
+            number : "999",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION 
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+                
+            }
+        // TRANSACTION 
+    })
+
+    document.getElementById("call_btn3").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert("You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Fire Service 999...?");
+ 
+        const data = {
+            title : "Fire Service Number",
+            number : "999",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+    document.getElementById("call_btn4").addEventListener("click", function () {
+            const coins = parseInt(document.getElementById("coin_main").innerText);
+
+            if (coins < 20) {
+                alert("You don't have enough coins. Minimum 20 coins required to call.");
+                return; 
+            }
+
+            const availableCoins = coins - 20;
+            document.getElementById("coin_main").innerText = availableCoins;
+
+            alert("Calling Ambulance  Service 1994-999999...?");
+
+        const data = {
+            title : "Ambulance Service",
+            number : "1994-999999",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+    document.getElementById("call_btn5").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert("You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Women & Child Helpline Service 109...?");
+
+        const data = {
+            title : "Woman & Child Helpline",
+            number : "109",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+    document.getElementById("call_btn6").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert("You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Anti-Correuption Helpline Service 106...?");
+
+        const data = {
+            title : "Anti-Corruption Helpline",
+            number : "106",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+    document.getElementById("call_btn7").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert("You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Electricity Helpline Service 16216...?");
+
+       
+        const data = {
+            title : "Electricity Helpline",
+            number : "16216",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+    document.getElementById("call_btn8").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert("You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Brac Helpline Service 16445...?");
+
+        // **** 
+        const data = {
+            title : "Brac Helpline",
+            number : "16445",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+    document.getElementById("call_btn9").addEventListener("click", function () {
+        const coins = parseInt(document.getElementById("coin_main").innerText);
+
+        if (coins < 20) {
+            alert(" You don't have enough coins. Minimum 20 coins required to call.");
+            return; 
+        }
+
+        const availableCoins = coins - 20;
+        document.getElementById("coin_main").innerText = availableCoins;
+
+        alert("Calling Bangladesh Railway Helpline Service 163...?");
+
+    
+        const data = {
+            title : "Bangladesh Railway Helpline",
+            number : "163",
+            time: new Date().toLocaleTimeString('en-US', { hour12: true})
+
+        }
+        transactionData.push(data)
+
+        // TRANSACTION START 
+        const transaction_container = document.getElementById("transaction_container");
+            transaction_container.innerText = ""
+
+            for(const data of transactionData){
+                const div = document.createElement("div");
+                div.innerHTML = `
+                        <div class="flex justify-between items-center  rounded-xl bg-gray-200 m-3 h-[80px] p-3">
+                            <div class="">
+                                <h1 class="font-bold text-xl">
+                                    ${data.title}
+                                </h1>
+                                <p class="text-gray-500 text-lg">
+                                    ${data.number}
+                                </p>
+                            </div>
+                            <div>
+                                <p class="text-lg">
+                                    ${data.time}
+                                </p>
+                            </div>
+                        </div>
+                    
+                `;
+                transaction_container.appendChild(div)
+            }
+        // TRANSACTION END
+
+    })
+
+
+    //  CLEAR BUTTON
+
+    document.getElementById("clear_btn").addEventListener("click", function() {
+        transactionData.length = 0;
+
+        const transaction_container = document.getElementById("transaction_container");
+        transaction_container.innerHTML = "";
+
+        alert("All transaction info has been deleted!");
+});
+
+// button copy 
+
+const numberMap = {
+    "copy_1": "999",
+    "copy_2": "999",
+    "copy_3": "999",
+    "copy_4": "1994-999999",
+    "copy_5": "109",
+    "copy_6": "106",
+    "copy_7": "16216",
+    "copy_8": "16445",
+    "copy_9": "163"
+};
+
+function handleCopy(event) {
+    const buttonId = event.target.id; 
+    const number = numberMap[buttonId]; 
+
+    if(!number) return; 
+
+    navigator.clipboard.writeText(number);
+
+    const copyElem = document.getElementById("copy_main");
+    const currentCount = parseInt(copyElem.innerText);
+    copyElem.innerText = currentCount + 1;
+
+    alert("Copying Number " + number + "...");
+}
+// check
+for(let id in numberMap) {
+    document.getElementById(id).addEventListener("click", handleCopy);
+}
+
+</script>
+</body>
+</html>
